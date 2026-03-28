@@ -821,7 +821,8 @@ BOOST_VERSION_FILES = [
     "include/boost-1_80/boost/version.hpp",
     "include/boost-1_82/boost/version.hpp",
     "include/boost-1_86/boost/version.hpp",
-    "include/boost-1_92/boost/version.hpp"
+    "include/boost-1_92/boost/version.hpp",
+    "include/boost-1_93/boost/version.hpp"
 ]
 
 def InstallBoost_Helper(context, force, buildArgs):
@@ -880,14 +881,14 @@ def InstallBoost_Helper(context, force, buildArgs):
     #   1.86.0 or newer, we choose it for all Visual Studio 2022 versions for
     #   simplicity.
     if IsVisualStudio2026OrGreater():
-        BOOST_VERSION = (1, 92, 0)
-        BOOST_SHA256 = "c46baee75ed4b558cf6553630d0615a147ed582812917b57e6f0839d1954549f"
+        BOOST_VERSION = (1, 93, 0)
+        BOOST_SHA256 = "bbd41bccca000a50cb1b7ad0cd62a852978edbb851a222a613601b2d35092b6c"
     elif IsVisualStudio2022OrGreater():
-        BOOST_VERSION = (1, 86, 0)
-        BOOST_SHA256 = "cd20a5694e753683e1dc2ee10e2d1bb11704e65893ebcc6ced234ba68e5d8646"
+        BOOST_VERSION = (1, 93, 0)
+        BOOST_SHA256 = "bbd41bccca000a50cb1b7ad0cd62a852978edbb851a222a613601b2d35092b6c"
     else:
-        BOOST_VERSION = (1, 85, 0)
-        BOOST_SHA256 = "e712fe7eb1b9ec37ac25102525412fb4d74e638996443944025791f48f29408a"
+        BOOST_VERSION = (1, 93, 0)
+        BOOST_SHA256 = "bbd41bccca000a50cb1b7ad0cd62a852978edbb851a222a613601b2d35092b6c"
 
     # Documentation files in the boost archive can have exceptionally
     # long paths. This can lead to errors when extracting boost on Windows,
